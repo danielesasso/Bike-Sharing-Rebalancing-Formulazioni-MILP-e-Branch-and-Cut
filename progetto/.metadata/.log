@@ -1,0 +1,19 @@
+!SESSION 2025-09-27 11:30:35.238 -----------------------------------------------
+eclipse.buildId=Build Community Edition
+java.fullversion=17.0.9+9
+JRE 17 Mac OS X aarch64-64-Bit 20231017_431 (JIT enabled, AOT enabled)
+OpenJ9   - 461bf3c70
+OMR      - 5eee6ad9d
+JCL      - 356287fbde7 based on jdk-17.0.9+9
+BootLoader constants: OS=macosx, ARCH=aarch64, WS=cocoa, NL=en_US
+Framework arguments:  -keyring /Users/daniele/.eclipse_keyring
+Command-line arguments:  -os macosx -ws cocoa -arch aarch64 -clean -keyring /Users/daniele/.eclipse_keyring
+
+!ENTRY org.eclipse.ui 2 2 2025-09-27 11:31:07.310
+!MESSAGE Invalid preference category path: org.eclipse.wst.html.ui.preferences.web (bundle: org.eclipse.wst.jsdt.ui, page: org.eclipse.wst.jsdt.ui.preferences.JavaBasePreferencePage)
+
+!ENTRY ilog.odms.ide.ui 1 0 2025-09-27 11:31:07.598
+!MESSAGE /Users/daniele/Applications/CPLEX_Studio_Community2212/cplex/bin/arm64_osx/cpxchecklic: Exiting with code 1
+
+!ENTRY ilog.odms.ide.opllang 1 0 2025-09-27 14:34:11.412
+!MESSAGE concert_wrap.IloEndMT
